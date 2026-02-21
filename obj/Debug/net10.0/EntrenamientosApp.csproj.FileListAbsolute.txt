@@ -1,0 +1,14 @@
+/Users/juditllergo/VisualStudio/EntrenamientosApp/bin/Debug/net10.0/EntrenamientosApp
+/Users/juditllergo/VisualStudio/EntrenamientosApp/bin/Debug/net10.0/EntrenamientosApp.deps.json
+/Users/juditllergo/VisualStudio/EntrenamientosApp/bin/Debug/net10.0/EntrenamientosApp.runtimeconfig.json
+/Users/juditllergo/VisualStudio/EntrenamientosApp/bin/Debug/net10.0/EntrenamientosApp.dll
+/Users/juditllergo/VisualStudio/EntrenamientosApp/bin/Debug/net10.0/EntrenamientosApp.pdb
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/EntrenamientosApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/EntrenamientosApp.AssemblyInfoInputs.cache
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/EntrenamientosApp.AssemblyInfo.cs
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/EntrenamientosApp.csproj.CoreCompileInputs.cache
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/EntrenamientosApp.dll
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/refint/EntrenamientosApp.dll
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/EntrenamientosApp.pdb
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/EntrenamientosApp.genruntimeconfig.cache
+/Users/juditllergo/VisualStudio/EntrenamientosApp/obj/Debug/net10.0/ref/EntrenamientosApp.dll
